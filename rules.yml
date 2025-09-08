@@ -1,0 +1,27 @@
+version: "3.1"
+
+rules:
+- rule: Greet
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: College Timings
+  steps:
+  - intent: ask_college_timings
+  - action: utter_college_timings
+
+- rule: College Events
+  steps:
+  - intent: ask_events
+  - action: utter_events
+
+- rule: Course Details
+  steps:
+  - intent: ask_course_details
+  - action: utter_course_details
+
+- rule: Results Info
+  steps:
+  - intent: ask_results
+  - action: utter_results

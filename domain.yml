@@ -1,0 +1,28 @@
+version: "3.1"
+
+intents:
+  - greet
+  - ask_college_timings
+  - ask_events
+  - ask_course_details
+  - ask_results
+
+responses:
+  utter_greet:
+    - text: "Hello! I am the College Helpdesk Bot. How can I help you today?"
+
+  utter_college_timings:
+    - text: "College timings are from 9 AM to 5 PM, Monday to Friday."
+
+  utter_events:
+    - text: "Upcoming events: Cultural Fest on 15th and Tech Seminar on 22nd."
+
+  utter_course_details:
+    - text: "We offer courses in Computer Science, Mechanical, Electrical, and Civil Engineering."
+
+  utter_results:
+    - text: "You can check your results on the official college website in the 'Results' section."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

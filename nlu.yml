@@ -1,0 +1,29 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+
+- intent: ask_college_timings
+  examples: |
+    - What are the college timings?
+    - When does college start?
+    - College working hours?
+
+- intent: ask_events
+  examples: |
+    - Tell me about upcoming events
+    - What are the events this month?
+
+- intent: ask_course_details
+  examples: |
+    - Tell me about computer science course
+    - What courses are available?
+
+- intent: ask_results
+  examples: |
+    - How can I check my results?
+    - Where can I see my grades?

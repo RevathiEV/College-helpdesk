@@ -1,0 +1,27 @@
+version: "3.1"
+
+stories:
+- story: greet path
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- story: college timings path
+  steps:
+    - intent: ask_college_timings
+    - action: utter_college_timings
+
+- story: events path
+  steps:
+    - intent: ask_events
+    - action: utter_events
+
+- story: course details path
+  steps:
+    - intent: ask_course_details
+    - action: utter_course_details
+
+- story: results path
+  steps:
+    - intent: ask_results
+    - action: utter_results
